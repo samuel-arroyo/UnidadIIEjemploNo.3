@@ -8,13 +8,21 @@ package unidadiiejemplono3;
  *
  * @author Samuel A
  */
-public class UnidadIIEjemploNo3 {
+public class UnidadIIEjemploNo3 
+{
 
     /**
      * @param args the command line arguments
      */
-    public static void main(String[] args) {
-        // TODO code application logic here
+    public static void main(String[] args) 
+    {
+       int salarioNeto;
+       int pagoXHoras = 20, horasTrabajadas = 35;
+       
+       salarioNeto = (horasTrabajadas >= 40) ? pagoXHoras * horasTrabajadas + 500 : pagoXHoras * horasTrabajadas;
+       
+         
+       System.out.println("El salario del empleado es" + salarioNeto);
     }
     
 }
